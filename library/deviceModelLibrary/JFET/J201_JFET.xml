@@ -1,0 +1,1 @@
+<library><model_name>NJF</model_name><ref_model>J201</ref_model><param><Beta>1.15e-3</Beta><Vto>-4.5</Vto><Lambda>8e-3</Lambda><Rd>10</Rd><Rs>10</Rs><Is>33.6e-15</Is><Cgs>2.4p</Cgs><Cgd>1.6p</Cgd><Pb>1</Pb><M>0.36</M><Fc>0.5</Fc><Kf>9.88e-18</Kf><Af>1</Af></param></library>

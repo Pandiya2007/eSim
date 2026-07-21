@@ -1,0 +1,1 @@
+.MODEL J201 NJF( Beta=1.15e-3 Vto=-4.5 Lambda=8e-3 Rd=10 Rs=10 Is=33.6e-15 Cgs=2.4p Cgd=1.6p Pb=1 M=0.36 Fc=0.5 Kf=9.88e-18 Af=1 )
