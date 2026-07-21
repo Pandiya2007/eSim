@@ -1,0 +1,24 @@
+<library>
+    <model_name>IRG4BC20W</model_name>
+    <ref_model>NPN</ref_model>
+    <param>
+        <VT>4.50</VT>
+        <KP>8.3</KP>
+        <TAU>150E-9</TAU>
+        <KF>0.25</KF>
+        <AREA>13.0E-6</AREA>
+        <AGD>6.5E-6</AGD>
+        <CGS>490E-12</CGS>
+        <COXD>38E-12</COXD>
+        <VTD>2.16</VTD>
+        <CGD>8.8E-12</CGD>
+        <QG>26E-9</QG>
+        <VCES>600</VCES>
+        <ICMAX>13</ICMAX>
+        <TDON>22E-9</TDON>
+        <TRISE>14E-9</TRISE>
+        <TDOFF>110E-9</TDOFF>
+        <TFALL>64E-9</TFALL>
+        <VGEMAX>20</VGEMAX>
+    </param>
+</library>
