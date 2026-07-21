@@ -1,0 +1,1 @@
+.MODEL EF25_Magnetic_Core Core( A=44.82  C=.4112 abc=123 Area=0.525 K=25.74 MS=415.2K Path=5.75 ALPHA=1e-6 )
