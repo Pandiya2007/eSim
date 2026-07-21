@@ -1,0 +1,1 @@
+<library><model_name>D</model_name><ref_model>IN4148_DIODE</ref_model><param><Is>4.532E-09</Is><Rs>0.6458</Rs><N>1.906</N><tt>3.48E-09</tt><Cjo>4.00E-12</Cjo><M>0.333</M><Vj>0.75</Vj><Bv>100</Bv><Ibv>1.00E-04</Ibv></param></library>
