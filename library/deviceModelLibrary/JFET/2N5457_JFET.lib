@@ -1,0 +1,1 @@
+.MODEL 2N5457_JFET NJF( Beta=0.48m Vto=-2.5 Lambda=5m Rd=1 Rs=1 Is=33.57f Cgs=4.5p Cgd=1.5p Pb=1 M=0.3622 Fc=0.5 Kf=9.882E-18 Af=1 )

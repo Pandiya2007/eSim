@@ -1,0 +1,1 @@
+<library><model_name>NJF</model_name><ref_model>2N5457_JFET</ref_model><param><Beta>0.48m</Beta><Vto>-2.5</Vto><Lambda>5m</Lambda><Rd>1</Rd><Rs>1</Rs><Is>33.57f</Is><Cgs>4.5p</Cgs><Cgd>1.5p</Cgd><Pb>1</Pb><M>0.3622</M><Fc>0.5</Fc><Kf>9.882E-18</Kf><Af>1</Af></param></library>
