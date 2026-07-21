@@ -1,0 +1,1 @@
+<library><model_name>D</model_name><ref_model>1N4733A_DIODE</ref_model><param><Is>1.000E-08</Is><Rs>7</Rs><N>1.30</N><tt>3.030E-09</tt><Cjo>1.7E-12</Cjo><M>0.20</M><Vj>1</Vj><Bv>5.1</Bv><Ibv>4.900E-02</Ibv><VZ>5.1</VZ></param></library>
